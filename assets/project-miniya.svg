@@ -1,0 +1,43 @@
+<svg width="420" height="178" viewBox="0 0 420 178" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Miniya Trends — Fashion E-Commerce Storefront and Admin Console">
+  <defs>
+    <linearGradient id="accent2" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 22) scale(160 95)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip2"><rect x="1" y="1" width="418" height="176" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip2)">
+    <rect width="420" height="178" fill="#0D1117"/>
+    <rect width="420" height="178" fill="url(#glow2)"/>
+    <rect width="420" height="2" fill="url(#accent2)"/>
+
+    <rect x="22" y="20" width="88" height="20" rx="5" fill="#1C1533" stroke="#453273" stroke-width="1"/>
+    <text x="66" y="34" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#A78BFA">E-COMMERCE</text>
+    <text x="398" y="34" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">02</text>
+
+    <text x="22" y="68" font-family="'Inter', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">Miniya Trends</text>
+
+    <text x="22" y="92" font-family="'Inter', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Responsive fashion storefront and admin panel with live</text>
+    <text x="22" y="110" font-family="'Inter', 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">search, cart, coupons, inventory, and order management.</text>
+
+    <g transform="translate(22, 126)" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#CBD5E1">
+      <circle cx="4" cy="4" r="3" fill="#A78BFA"/>
+      <text x="12" y="7.5">JavaScript</text>
+      <circle cx="88" cy="4" r="3" fill="#38BDF8"/>
+      <text x="96" y="7.5">Node.js</text>
+      <circle cx="154" cy="4" r="3" fill="#60A5FA"/>
+      <text x="162" y="7.5">SQLite</text>
+      <circle cx="215" cy="4" r="3" fill="#8B5CF6"/>
+      <text x="223" y="7.5">HTML / CSS</text>
+    </g>
+
+    <line x1="22" y1="148" x2="398" y2="148" stroke="#1E293B" stroke-width="1"/>
+    <text x="22" y="165" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B">AnandForgeX/miniya-trends</text>
+    <text x="398" y="165" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#A78BFA">View Repo →</text>
+  </g>
+  <rect x="0.75" y="0.75" width="418.5" height="176.5" rx="12" stroke="#1E293B" stroke-width="1.2"/>
+</svg>
